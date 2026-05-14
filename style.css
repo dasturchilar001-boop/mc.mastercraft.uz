@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f3f3f3;
+}
+
+.container {
+  width: 1000px;
+  margin: auto;
+  background: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  color: red;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text span {
+  color: red;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  line-height: 25px;
+  color: #555;
+}
+
+.btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+}
+
+.hero img {
+  width: 400px;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 60px 40px;
+}
+
+.about img {
+  width: 350px;
+}
+
+.about-text {
+  width: 500px;
+}
+
+.about-text h2 {
+  margin-bottom: 20px;
+}
+
+.about-text span {
+  color: red;
+}
+
+.about-text p {
+  line-height: 24px;
+  color: #555;
+}
+
+.services {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card {
+  width: 30%;
+  padding: 20px;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: red;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 22px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  border-top: 1px solid #ddd;
+}
+
+.bottom {
+  background: red;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
